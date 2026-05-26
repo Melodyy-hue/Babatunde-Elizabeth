@@ -30,14 +30,6 @@ export default function TabLayout() {
           tabBarIcon: ({ color }) => <IconSymbol size={28} name="paperplane.fill" color={color} />,
         }}
       />
-      
-      <Tabs.Screen
-      name="calculator"
-      options={{
-        title: 'Calculator',
-        tabBarIcon: ({ color }) => <IconSymbol size={28} name="plus.slash.minus" color={color} />,
-      }}
-      />
     </Tabs>
   );
 }
